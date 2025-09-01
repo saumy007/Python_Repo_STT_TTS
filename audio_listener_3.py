@@ -267,7 +267,7 @@ def run_main_loop():
             
             print(f"\n--- Recording {current_recording_idx + 1}/{total_recordings} ---")
             print(f"Beep Time: {current_task['beep_time']}s | Volume: {current_task['category']} | Style: {current_task['style']}")
-            print("Instructions: Please say 'Hello Jio' with the specified voice.")
+            print("Instructions: Please say 'Hello ' with the specified voice.")
 
             filename = None
             while True:
